@@ -1963,6 +1963,166 @@ body.subpage .page-wrap {
 
 /* Studio home */
 
+html.home-compact {
+  scroll-snap-type: none;
+  overflow-x: clip;
+}
+
+.home-compact .home-intro,
+.home-compact .home-tools {
+  position: relative;
+  padding: 5.6rem 6vw 1rem;
+}
+
+.home-compact .home-intro {
+  overflow-x: hidden;
+}
+
+.home-compact .home-tools {
+  padding-top: 0.2rem;
+  padding-bottom: 1.6rem;
+}
+
+.home-compact .home-intro .section-inner,
+.home-compact .tools-inner {
+  width: min(1440px, 100%);
+}
+
+.home-compact .home-intro .section-inner,
+.home-compact .home-tools .section-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.home-compact .intro h1 {
+  max-width: 16em;
+}
+
+.chain-plain {
+  margin: 0.75rem 0 0;
+  max-width: 42rem;
+  color: var(--ink);
+  font-size: 1.02rem;
+}
+
+.home-footer {
+  padding: 0.4rem 4vw 1.1rem;
+}
+
+.niche-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+.niche-box {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0.85rem 0.85rem 0.95rem;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--bg) 78%, transparent);
+}
+
+.niche-box:nth-child(5n + 1) { border-radius: 1.3rem 1.7rem 1.15rem 1.45rem; }
+.niche-box:nth-child(5n + 2) { border-radius: 1.65rem 1.15rem 1.5rem 1.2rem; }
+.niche-box:nth-child(5n + 3) { border-radius: 1.15rem 1.5rem 1.3rem 1.6rem; }
+.niche-box:nth-child(5n + 4) { border-radius: 1.5rem 1.2rem 1.65rem 1.1rem; }
+.niche-box:nth-child(5n + 5) { border-radius: 1.25rem 1.55rem 1.2rem 1.4rem; }
+
+.niche-box h3 {
+  margin: 0 0 0.65rem;
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+
+.niche-tools {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.niche-tools li {
+  display: grid;
+  gap: 0.28rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--line);
+}
+
+.niche-tool-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.35rem 0.5rem;
+}
+
+.niche-tool-head strong {
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.niche-tools p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.35;
+}
+
+.niche-tools .btn-civi {
+  width: fit-content;
+  margin-top: 0.15rem;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.82rem;
+}
+
+.about-block {
+  margin-top: 2.4rem;
+}
+
+#consult {
+  scroll-margin-top: 6.2rem;
+}
+
+.about-block h2 {
+  font-size: clamp(1.45rem, 2vw, 1.9rem);
+  margin: 0.15rem 0 0.7rem;
+}
+
+.about-block .consult-steps h3 {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+
+.about-block .journal-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.35rem 1.5rem;
+  margin: 0.4rem 0 1.15rem;
+  padding: 0;
+}
+
+.about-block .journal-list a {
+  display: block;
+  padding: 0.85rem 0 0.95rem;
+  border-top: 1px solid var(--line);
+  color: inherit;
+  text-decoration: none;
+}
+
+.about-block .journal-list h3 {
+  margin: 0.1rem 0 0;
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+}
+
 .intro-actions {
   display: flex;
   flex-wrap: wrap;
@@ -2226,26 +2386,34 @@ body.subpage .page-wrap {
   .tools-inner {
     width: min(1440px, 100%);
   }
+}
 
-  .tool-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+@media (max-width: 1180px) {
+  .niche-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 980px) {
-  .chain-options,
-  .tool-grid {
+  .about-block .practice,
+  .about-block .garden-layers,
+  .about-block .journal-list {
     grid-template-columns: 1fr 1fr;
   }
 }
 
 @media (max-width: 720px) {
-  .chain-steps,
-  .chain-options,
-  .tool-grid,
+  .niche-grid,
   .intro-actions,
-  .intro.snap-section .intro-purpose {
+  .about-block .practice,
+  .about-block .garden-layers,
+  .about-block .journal-list {
     grid-template-columns: 1fr;
+  }
+
+  .niche-tool-head {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .intro-actions {
@@ -2260,9 +2428,10 @@ body.subpage .page-wrap {
     font-size: 1rem;
   }
 
-  .chain-section.snap-section,
-  .tools-section.snap-section {
-    padding-top: 6.6rem;
+  .home-compact .home-intro,
+  .home-compact .home-tools {
+    padding-left: 5vw;
+    padding-right: 5vw;
   }
 }
 
