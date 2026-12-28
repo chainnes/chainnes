@@ -2072,11 +2072,28 @@ html.home-compact {
   line-height: 1.35;
 }
 
-.niche-tools .btn-civi {
+.niche-tools .status-chip {
+  align-self: flex-start;
+}
+
+.niche-tools .btn-civi,
+.niche-tools .btn-live {
   width: fit-content;
   margin-top: 0.15rem;
   padding: 0.4rem 0.75rem;
   font-size: 0.82rem;
+}
+
+.btn-live {
+  background: color-mix(in srgb, var(--forest) 16%, transparent);
+  color: var(--ink);
+  border-color: color-mix(in srgb, var(--forest) 42%, var(--line));
+}
+
+.btn-live:hover {
+  background: color-mix(in srgb, var(--forest) 26%, transparent);
+  border-color: var(--forest);
+  color: var(--forest);
 }
 
 .about-block {
@@ -2414,6 +2431,13 @@ html.home-compact {
   .niche-tool-head {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .niche-tools .btn-civi,
+  .niche-tools .btn-live {
+    min-height: 44px;
+    padding: 0.55rem 0.9rem;
+    font-size: 0.9rem;
   }
 
   .intro-actions {
