@@ -1,16 +1,32 @@
 # Chainnes
 
-Static site for [chainnes.com](https://chainnes.com), a one-person solarpunk studio. Pages live in `public/` and deploy as a Cloudflare Worker with static assets.
+**Solarpunk Tech Studio · Full-Stack AI & Workflow Automation**  
+Built by **Charlene Anne Cordero (Chai)** — Quezon City, Philippines
 
-## Local
+I build practical AI systems, automated workflows, and lightweight web apps that turn messy data into usable tools.
 
-```bash
-npm install
-npm run dev
-```
+---
 
-## Cloudflare
+### What I’m Building
 
-Workers Builds on the `main` branch deploys this repo. Leave the build command empty. The deploy command is `npx wrangler deploy`.
+* **[Habi PH](https://civi-ph.charlenecordero.com)** (`civi-dashboard`) — Philippine community intelligence and public-data hub *(formerly Civi)*
+* **[ibasari](https://github.com/chainnes/ibasari)** — Circular-economy platform for preloved items and slow fashion
+* **[syco.ai](https://github.com/chainnes/syco.ai)** — Web interface & studio experiment
+* **[gleer-app](https://github.com/chainnes/gleer-app)** — Python-based application prototype
+* **TU Performance Hub** — Internal analytics & workflow web app powered by Google Apps Script and Amazon Bedrock
 
-`name` in `wrangler.jsonc` must match the Worker on the chainnes.com Workers page. The custom domain `chainnes.com` is declared there so deploys keep the hostname.
+---
+
+### Stack & Tools
+
+* **AI & Automation:** Python, AWS AI / Amazon Bedrock, LLM RAG, n8n, Google Apps Script
+* **Web & Edge:** JavaScript / TypeScript, HTML/CSS, Cloudflare Pages & Workers, GitHub Actions
+* **Data:** SQL, Supabase, MongoDB Atlas
+
+---
+
+### Links
+
+* **Portfolio:** [charlenecordero.com](https://charlenecordero.com)
+* **Studio:** [chainnes.com](https://chainnes.com)
+* **Socials:** [@chainnestech](https://www.tiktok.com/@chainnestudio) · LinkedIn: `company/chainnes`
