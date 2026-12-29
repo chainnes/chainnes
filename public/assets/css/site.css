@@ -1975,7 +1975,7 @@ html.home-compact {
 }
 
 .home-compact .home-intro {
-  overflow-x: hidden;
+  overflow: clip;
 }
 
 .home-compact .home-tools {
