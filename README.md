@@ -9,11 +9,10 @@ I build practical AI systems, automated workflows, and lightweight web apps that
 
 ### What I’m Building
 
-* **[Habi PH](https://civi-ph.charlenecordero.com)** (`civi-dashboard`) — Philippine community intelligence and public-data hub *(formerly Civi)*
+* **[CIVI PH](https://civi-ph.charlenecordero.com)** (`civi-dashboard`) — Philippine community intelligence and public-data hub *(formerly Civi)*
 * **[ibasari](https://github.com/chainnes/ibasari)** — Circular-economy platform for preloved items and slow fashion
-* **[syco.ai](https://github.com/chainnes/syco.ai)** — Web interface & studio experiment
-* **[gleer-app](https://github.com/chainnes/gleer-app)** — Python-based application prototype
-* **TU Performance Hub** — Internal analytics & workflow web app powered by Google Apps Script and Amazon Bedrock
+* **[cyco.ai](https://github.com/chainnes/syco.ai)** — Web interface & studio experiment
+* **[TU Performance Hub](https://chai-performance-hub.pages.dev/)** — Internal analytics & workflow web app powered by Google Apps Script and Amazon Bedrock
 
 ---
 
