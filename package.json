@@ -5,7 +5,10 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "preview": "wrangler preview",
-    "check": "wrangler deploy --dry-run"
+    "check": "wrangler deploy --dry-run",
+    "sync-config": "cp shared/pricing.js shared/catalog.js app/shared/",
+    "db:local": "wrangler d1 migrations apply chainnes-app --local --config app/wrangler.jsonc",
+    "dev:app": "cd app && wrangler pages dev public --port 8788 --d1 DB=00000000-0000-4000-8000-000000000001 --persist-to .wrangler/state"
   },
   "devDependencies": {
     "wrangler": "^4.45.0"

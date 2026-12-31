@@ -1,10 +1,22 @@
+<<<<<<< HEAD
 Chainnes
 
 Build with intelligence, automate with purpose.
 Solarpunk Creative Tech Studio · Philippines first, then ASEAN
+=======
+# Chainnes Studio
+
+Build with intelligence. Automate with purpose.
+
+Chainnes is a solarpunk creative tech studio. This repo holds two sites:
+
+- `public/` is the marketing site for [chainnes.com](https://chainnes.com).
+- `app/` is Chainnes Studio for [app.chainnes.com](https://app.chainnes.com).
+>>>>>>> 703eb33 (Launch Chainnes Studio and a solarpunk marketing site.)
 
 ![App Hub
 
+<<<<<<< HEAD
 About
 
 Chainnes is an independent solarpunk creative tech studio based in the Philippines. We build repairable, local-first, browser-native tools, spatial maps, and AI automation workflows that help technology and nature coexist harmoniously.
@@ -68,3 +80,23 @@ We partner asynchronously with founders, NGOs, LGUs, and climate-minded business
 • Studio & Inquiries: chainnes.com
 • Founder & Creative R&D: charlenecordero.com (@chai.env)
 © 2026 Chainnes · Built by Charlene Anne Cordero
+=======
+```bash
+npm install
+npm run dev
+npm run db:local
+npm run dev:app
+```
+
+## Prices and limits
+
+Edit `shared/pricing.js`, then run `npm run sync-config`.
+
+## Deploy
+
+The marketing site keeps the existing `chainnes` deploy on `main`.
+
+The app is a separate Cloudflare Pages project named `chainnes-app`. Bind D1 database `chainnes-app` as `DB`, apply `app/migrations`, and attach `app.chainnes.com`.
+
+See `docs/` for setup, architecture, and the walkthrough.
+>>>>>>> 703eb33 (Launch Chainnes Studio and a solarpunk marketing site.)
