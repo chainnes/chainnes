@@ -25,7 +25,7 @@
   if (page === "templates") {
     fetch("/assets/js/catalog.json").then((r) => r.json()).then((catalog) => {
       document.getElementById("template-grid").innerHTML = catalog.templates.map((template) =>
-        `<a class="card" href="/templates/${template.slug}/"><h2>${template.name}</h2><p class="chain-line">${(template.chain || []).join(" → ")}</p></a>`
+        `<a class="card" href="/templates/${template.slug}/"><h2>${template.name}</h2><p class="chain-line">${template.chainLabel || (template.chain || []).join(" → ")}</p></a>`
       ).join("");
     });
   }

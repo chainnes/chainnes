@@ -25,6 +25,7 @@ export const TEMPLATES = [
     tier: "free",
     summary: "Manila weather, heat index over 40, alert card.",
     chain: ["weather", "threshold", "card"],
+    chainLabel: "Weather → Heat rule → Card",
     example: "Manila weather → heat index > 40 → alert"
   },
   {
@@ -32,49 +33,56 @@ export const TEMPLATES = [
     name: "Air quality checker",
     tier: "free",
     summary: "PM2.5, trend, and a live status chart.",
-    chain: ["air", "trend", "chart"]
+    chain: ["air", "trend", "chart"],
+    chainLabel: "Air → Trend → Chart"
   },
   {
     slug: "garden-planner",
     name: "Garden & planting planner",
     tier: "free",
     summary: "Rain and sun, a planting rule, and an advice card.",
-    chain: ["weather", "threshold", "card"]
+    chain: ["weather", "threshold", "card"],
+    chainLabel: "Weather → Rain rule → Card"
   },
   {
     slug: "rain-flood",
     name: "Rain/flood watch",
     tier: "free",
     summary: "Rainfall totals, a rain chart, and a watch card.",
-    chain: ["weather", "trend", "chart"]
+    chain: ["weather", "trend", "chart"],
+    chainLabel: "Weather → Trend → Chart"
   },
   {
     slug: "green-space",
     name: "Green-space map",
     tier: "free",
     summary: "Satellite imagery, your pins, and a map.",
-    chain: ["satellite", "pins", "map"]
+    chain: ["satellite", "pins", "map"],
+    chainLabel: "Imagery → Pins → Map"
   },
   {
     slug: "ai-footprint",
     name: "AI Footprint Meter",
     tier: "free",
     summary: "Log your AI calls and estimate energy, water, and CO2e.",
-    chain: ["pins", "trend", "card", "chart"]
+    chain: ["pins", "trend", "card", "chart"],
+    chainLabel: "AI log → Trend → Card"
   },
   {
     slug: "watershed-canopy",
     name: "Watershed & Canopy Watch",
     tier: "free",
     summary: "Satellite NDVI, a forest change rule, and a GIS map.",
-    chain: ["satellite", "threshold", "map"]
+    chain: ["satellite", "threshold", "map"],
+    chainLabel: "Satellite NDVI → Forest change rule → GIS Map"
   },
   {
     slug: "solar-microgrid",
     name: "Solar & Microgrid Pulse",
     tier: "free",
     summary: "Irradiance, an efficiency rule, and a living wallpaper.",
-    chain: ["weather", "threshold", "card"]
+    chain: ["weather", "threshold", "card"],
+    chainLabel: "IoT inverter / irradiance → Efficiency rule → Wallpaper"
   }
 ];
 

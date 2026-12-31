@@ -65,7 +65,7 @@ for (const template of TEMPLATES) {
     title: template.name,
     heading: template.name,
     line: template.summary,
-    extra: `<p class="chain-line">${template.chain.join(" → ")}</p>
+    extra: `<p class="chain-line">${template.chainLabel || template.chain.join(" → ")}</p>
     <p><a class="btn-primary" href="https://app.chainnes.com/signup/">Start building</a></p>`
   }));
 }
