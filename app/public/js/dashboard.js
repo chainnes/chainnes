@@ -8,11 +8,12 @@
     const data = await api("/api/stories");
     const root = document.getElementById("story-list");
     root.innerHTML = "";
-    if (!data.stories.length) {
-      root.innerHTML = "<p class='muted'>No stories yet. Start from a blank map or a template.</p>";
+    const tools = data.tools || data.stories || [];
+    if (!tools.length) {
+      root.innerHTML = "<p class='muted'>No tools yet. Start from a blank chain or a template.</p>";
       return;
     }
-    data.stories.forEach((story) => {
+    tools.forEach((story) => {
       const row = document.createElement("article");
       row.className = "card story-row";
       row.innerHTML = `<strong>${story.title}</strong>
@@ -26,7 +27,7 @@
   }
 
   document.getElementById("new-story").addEventListener("click", async () => {
-    const created = await api("/api/stories", { method: "POST", body: JSON.stringify({ title: "Untitled story" }) });
+    const created = await api("/api/stories", { method: "POST", body: JSON.stringify({ title: "Untitled tool" }) });
     location.href = "/editor/?id=" + encodeURIComponent(created.story.id);
   });
   document.getElementById("logout").addEventListener("click", async () => {
@@ -44,7 +45,7 @@
     if (button.dataset.dup) {
       await api("/api/stories/" + button.dataset.dup + "?duplicate=1", { method: "POST", body: "{}" });
     }
-    if (button.dataset.del && confirm("Delete this story?")) {
+    if (button.dataset.del && confirm("Delete this tool?")) {
       await api("/api/stories/" + button.dataset.del, { method: "DELETE" });
     }
     refresh();

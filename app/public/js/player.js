@@ -15,7 +15,7 @@ window.ChainnesPlayer = {
   },
   applyLayers(map, story) {
     const layers = story.layers || [];
-    if (layers.includes("satellite")) {
+    if (layers.includes("satellite") || layers.includes("map imagery")) {
       const date = story.satelliteDate || "2026-11-01";
       if (!map.getSource("gibs")) {
         map.addSource("gibs", {

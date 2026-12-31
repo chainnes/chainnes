@@ -86,6 +86,34 @@ input, select, textarea {
 .share-map { height: 70vh; border-radius: 1.2rem; overflow: hidden; }
 .price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .tag { color: var(--gold); font-weight: 600; }
+.chain-editor { grid-template-columns: 220px 1fr 280px; }
+.chain-list { display: grid; gap: 0.4rem; }
+.chain-block {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.8rem 1rem;
+  border-radius: 1.1rem;
+  border: 1px solid var(--line);
+  background: var(--card);
+  animation: snap 0.35s ease;
+}
+.chain-link { text-align: center; color: var(--gold); }
+.block-chip { width: 100%; justify-content: flex-start; }
+.eco-badge {
+  margin: 0;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.mini-chart { display: flex; align-items: flex-end; gap: 3px; height: 80px; }
+.mini-chart i { flex: 1; background: var(--forest); border-radius: 4px 4px 0 0; display: block; }
+.preview-map { height: 280px; border-radius: 1rem; overflow: hidden; }
+@keyframes snap { from { transform: translateY(8px); opacity: 0.4; } to { transform: none; opacity: 1; } }
 @media (max-width: 900px) {
   .editor { grid-template-columns: 1fr; }
   .panel { border: 0; border-bottom: 1px solid var(--line); }

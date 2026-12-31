@@ -1,11 +1,13 @@
 # System design
 
-Chainnes Studio has two public surfaces.
+Chainnes has two public surfaces.
 
-The marketing site on chainnes.com explains the product in a few screens: a live map, layer previews, templates, and pricing. It does not store accounts.
+The marketing site on chainnes.com explains the product in a few screens: tagline, chain example, templates, pricing, and roadmap. It does not store accounts.
 
-The app on app.chainnes.com holds accounts, stories, publishing, and export. Session cookies are scoped to `app.chainnes.com`.
+The app on app.chainnes.com holds accounts, tools, publishing, and export. Session cookies are scoped to `app.chainnes.com`.
 
-Stories are private until the owner publishes one. A published story gets a share id and a public page at `/s/<id>`.
+A tool is a linear chain of blocks. Tools stay private until the owner publishes one. A published tool gets a share id and a public page at `/s/<id>`.
 
-Free accounts can keep unlimited stories and may publish or export HTML once per UTC month. Pro is a waitlist. No card is collected.
+Free accounts can keep unlimited tools and may publish or export HTML once per UTC month. Pro is a waitlist. No card is collected.
+
+Open-Meteo's free API is non-commercial. The app still calls it and documents that limit.
