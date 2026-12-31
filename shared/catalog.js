@@ -61,6 +61,20 @@ export const TEMPLATES = [
     tier: "free",
     summary: "Log your AI calls and estimate energy, water, and CO2e.",
     chain: ["pins", "trend", "card", "chart"]
+  },
+  {
+    slug: "watershed-canopy",
+    name: "Watershed & Canopy Watch",
+    tier: "free",
+    summary: "Satellite NDVI, a forest change rule, and a GIS map.",
+    chain: ["satellite", "threshold", "map"]
+  },
+  {
+    slug: "solar-microgrid",
+    name: "Solar & Microgrid Pulse",
+    tier: "free",
+    summary: "Irradiance, an efficiency rule, and a living wallpaper.",
+    chain: ["weather", "threshold", "card"]
   }
 ];
 
@@ -142,6 +156,27 @@ export function templateTool(slug) {
         { id: "1", type: "satellite" },
         { id: "2", type: "pins" },
         { id: "3", type: "map" }
+      ]
+    };
+  }
+  if (slug === "watershed-canopy") {
+    return {
+      ...base,
+      place: { name: "Marikina watershed", lat: 14.6507, lon: 121.1029 },
+      chain: [
+        { id: "1", type: "satellite" },
+        { id: "2", type: "threshold", field: "rain24", op: "gte", value: 20 },
+        { id: "3", type: "map" }
+      ]
+    };
+  }
+  if (slug === "solar-microgrid") {
+    return {
+      ...base,
+      chain: [
+        { id: "1", type: "weather" },
+        { id: "2", type: "threshold", field: "radiation", op: "gte", value: 400 },
+        { id: "3", type: "card" }
       ]
     };
   }

@@ -227,6 +227,28 @@
         "card",
         "chart"
       ]
+    },
+    {
+      "slug": "watershed-canopy",
+      "name": "Watershed & Canopy Watch",
+      "tier": "Free",
+      "summary": "Satellite NDVI, a forest change rule, and a GIS map.",
+      "chain": [
+        "satellite",
+        "threshold",
+        "map"
+      ]
+    },
+    {
+      "slug": "solar-microgrid",
+      "name": "Solar & Microgrid Pulse",
+      "tier": "Free",
+      "summary": "Irradiance, an efficiency rule, and a living wallpaper.",
+      "chain": [
+        "weather",
+        "threshold",
+        "card"
+      ]
     }
   ]
 }

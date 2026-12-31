@@ -10,7 +10,7 @@ export const PRICING = {
     publishOrExportPerMonth: 1,
     layerIds: ["weather", "air", "satellite", "pins", "summary", "threshold", "trend", "card", "chart", "map", "share", "embed", "email"],
     blockIds: ["weather", "air", "satellite", "pins", "summary", "threshold", "trend", "card", "chart", "map", "share", "embed", "email"],
-    templateIds: ["barangay-heat", "air-quality", "garden-planner", "rain-flood", "green-space", "ai-footprint"]
+    templateIds: ["barangay-heat", "air-quality", "garden-planner", "rain-flood", "green-space", "ai-footprint", "watershed-canopy", "solar-microgrid"]
   },
   pro: {
     id: "pro",
@@ -22,7 +22,7 @@ export const PRICING = {
     publishOrExportPerMonth: null,
     layerIds: ["weather", "air", "satellite", "pins", "summary", "threshold", "trend", "card", "chart", "map", "share", "embed", "email"],
     blockIds: ["weather", "air", "satellite", "pins", "summary", "threshold", "trend", "card", "chart", "map", "share", "embed", "email"],
-    templateIds: ["barangay-heat", "air-quality", "garden-planner", "rain-flood", "green-space", "ai-footprint"]
+    templateIds: ["barangay-heat", "air-quality", "garden-planner", "rain-flood", "green-space", "ai-footprint", "watershed-canopy", "solar-microgrid"]
   }
 };
 

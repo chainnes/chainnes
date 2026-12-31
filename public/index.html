@@ -4,7 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chainnes</title>
-  <meta name="description" content="Build with intelligence. Automate with purpose. Chain simple blocks into tools for a greener world.">
+  <meta name="description" content="Chain live Earth data into embeddable widgets, ambient wallpapers, and AI tools for a greener world. No code needed.">
+  <meta property="og:title" content="Chainnes">
+  <meta property="og:description" content="Chain live Earth data into embeddable widgets, ambient wallpapers, and AI tools for a greener world. No code needed.">
+  <meta property="og:url" content="https://chainnes.com/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Chainnes">
+  <meta name="twitter:description" content="Chain live Earth data into embeddable widgets, ambient wallpapers, and AI tools for a greener world. No code needed.">
   <link rel="canonical" href="https://chainnes.com/">
   <link rel="icon" type="image/png" href="/assets/images/chainnes-logo-day.png">
   <script src="/assets/js/theme.js"></script>
@@ -21,15 +28,25 @@
       <canvas id="hero-motion" aria-hidden="true"></canvas>
       <div class="hero-copy">
         <h1>Build with intelligence. Automate with purpose.</h1>
-        <p class="sub">Chain simple blocks into tools for a greener world. No code needed.</p>
+        <p class="sub">Chain live Earth data into embeddable widgets, ambient wallpapers, and AI tools for a greener world. No code needed.</p>
         <div class="hero-actions">
           <a class="btn-primary" href="https://app.chainnes.com/signup/">Start building</a>
           <a class="btn" href="/templates/">See templates</a>
         </div>
       </div>
-      <div class="hero-stage">
+      <div class="hero-stage" data-surface="widget">
         <div class="live-pill"><span><i class="live-dot"></i> Live</span><button class="replay" type="button" data-replay>Replay</button></div>
         <div id="hero-map"></div>
+        <div class="surface-demo" data-surface-demo>
+          <p class="surface-kicker">Manila heat</p>
+          <strong data-surface-title>Embeddable card</strong>
+          <p data-surface-copy>Heat index 41. Alert on.</p>
+        </div>
+        <div class="surface-toggles" role="tablist" aria-label="Output surface">
+          <button type="button" class="is-on" data-surface-btn="widget">Web Widget</button>
+          <button type="button" data-surface-btn="wallpaper">Live Wallpaper</button>
+          <button type="button" data-surface-btn="mcp">MCP Tool</button>
+        </div>
       </div>
     </section>
 
@@ -43,11 +60,16 @@
       <h2>A tool is a chain</h2>
       <p class="line">Data in → do something → result out.</p>
       <div class="chain-demo" aria-label="Example chain">
-        <div class="snap">Manila weather</div>
+        <div class="snap">Manila weather / satellite</div>
         <span>→</span>
-        <div class="snap">Heat index &gt; 40</div>
+        <div class="snap">Heat index &gt; 40 + AI summary</div>
         <span>→</span>
-        <div class="snap">Alert</div>
+        <div class="snap">Publish as</div>
+      </div>
+      <div class="publish-row">
+        <span>Embeddable Card</span>
+        <span>Ambient Wallpaper</span>
+        <span>MCP Endpoint</span>
       </div>
     </section>
 
@@ -59,12 +81,23 @@
         <span>→</span>
         <div class="snap">Alert</div>
         <span>→</span>
-        <div class="snap">Card</div>
+        <div class="snap">Anywhere</div>
       </div>
       <div class="steps">
-        <article class="card"><h3>1. Pick blocks</h3><p class="line">Weather, air, maps, your pins.</p></article>
-        <article class="card"><h3>2. Chain them</h3><p class="line">AI summary, rules, charts, maps.</p></article>
-        <article class="card"><h3>3. Launch</h3><p class="line">Share a link or embed it.</p></article>
+        <article class="card"><h3>1. Pick blocks</h3><p class="line">Connect weather, air quality, satellite maps, or IoT sensors.</p></article>
+        <article class="card"><h3>2. Chain them</h3><p class="line">Add threshold rules, trend charts, GIS layers, or AI summaries.</p></article>
+        <article class="card"><h3>3. Launch anywhere</h3><p class="line">Embed on any website, set as a living wallpaper, or plug into AI assistants via MCP.</p></article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2>One chain. Every surface.</h2>
+      <p class="line">Turn real-time environmental data into calm, actionable tools wherever people look.</p>
+      <div class="cards two">
+        <article class="card"><h3>Web Widgets &amp; Embeds</h3><p class="line">Drop live flood watches, heat alerts, or green-space maps onto any website, school portal, or community hub like Civi.</p></article>
+        <article class="card"><h3>Ambient Live Wallpapers</h3><p class="line">Calm technology for desktop and mobile—let your screen subtly shift with local air quality, rainfall, or solar rhythms.</p></article>
+        <article class="card"><h3>MCP Tools for AI</h3><p class="line">Give Claude, Cursor, and custom agents real-time ecological context before they plan, code, or automate.</p></article>
+        <article class="card"><h3>Instant Share Cards</h3><p class="line">Lightweight, zero-install alert links built for fast sharing in barangay and community group chats.</p></article>
       </div>
     </section>
 
@@ -78,6 +111,8 @@
         <a class="card" href="/templates/rain-flood/"><h3>Rain/flood watch</h3><p class="chain-line">Weather → Trend → Chart</p></a>
         <a class="card" href="/templates/green-space/"><h3>Green-space map</h3><p class="chain-line">Imagery → Pins → Map</p></a>
         <a class="card" href="/templates/ai-footprint/"><h3>AI Footprint Meter</h3><p class="chain-line">AI log → Trend → Card</p></a>
+        <a class="card" href="/templates/watershed-canopy/"><h3>Watershed &amp; Canopy Watch</h3><p class="chain-line">Satellite NDVI → Forest change rule → GIS Map</p></a>
+        <a class="card" href="/templates/solar-microgrid/"><h3>Solar &amp; Microgrid Pulse</h3><p class="chain-line">IoT inverter / irradiance → Efficiency rule → Wallpaper</p></a>
       </div>
     </section>
 
@@ -98,11 +133,11 @@
 
     <section class="section reveal roadmap">
       <h2>Roadmap</h2>
-      <p class="line">Web studio now. Phone and sensors next. AI assistants after that.</p>
+      <p class="line">Build once. Publish anywhere.</p>
       <ol class="road-strip">
-        <li><strong>Phase 1</strong> Web studio</li>
-        <li><strong>Phase 2</strong> Mobile, push, device API</li>
-        <li><strong>Phase 3</strong> MCP tools</li>
+        <li><strong>Phase 1 — Web Studio &amp; Embeds</strong> Visual chain builder, shareable links, and iframe/script widgets (powering live hubs like Civi).</li>
+        <li><strong>Phase 2 — MCP &amp; Developer APIs</strong> One-click MCP server endpoints and webhooks for AI agents, GIS pipelines, and IoT sensors.</li>
+        <li><strong>Phase 3 — Ambient Wallpapers &amp; Spatial</strong> Living desktop/mobile wallpapers and WebAR ecological overlays.</li>
       </ol>
     </section>
   </main>
