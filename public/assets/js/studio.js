@@ -237,10 +237,32 @@
     });
   }
 
+  function surfaces() {
+    const stage = document.querySelector(".hero-stage");
+    const title = document.querySelector("[data-surface-title]");
+    const copy = document.querySelector("[data-surface-copy]");
+    if (!stage || !title || !copy) return;
+    const views = {
+      widget: ["Embeddable card", "Heat index 41. Alert on."],
+      wallpaper: ["Live wallpaper", "Air and rain tint the screen."],
+      mcp: ["MCP tool", "chainnes.heat({ place: \"Manila\" })"]
+    };
+    document.querySelectorAll("[data-surface-btn]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const key = button.dataset.surfaceBtn;
+        stage.dataset.surface = key;
+        title.textContent = views[key][0];
+        copy.textContent = views[key][1];
+        document.querySelectorAll("[data-surface-btn]").forEach((item) => item.classList.toggle("is-on", item === button));
+      });
+    });
+  }
+
   nav();
   footer();
   reveal();
   tiles();
   heroMotion();
   heroMap();
+  surfaces();
 })();

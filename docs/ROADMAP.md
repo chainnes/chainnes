@@ -1,21 +1,13 @@
 # Roadmap
 
-## Phase 1 — Web studio (now)
+## Phase 1 — Web Studio & Embeds
 
-Chainnes is a no-code web app. People chain blocks into small solarpunk tools: data in, do something, result out.
+Visual chain builder, shareable links, and iframe/script widgets (powering live hubs like Civi).
 
-Launch blocks: Open-Meteo weather, Open-Meteo air quality, NASA GIBS map imagery, user pins/CSV, Workers AI summary, rule/threshold alert, average/trend, card, chart, map, public share link, embed snippet, and email alert when `RESEND_API_KEY` is set.
+## Phase 2 — MCP & Developer APIs
 
-Launch templates: Barangay heat alert, Air quality checker, Garden & planting planner, Rain/flood watch, Green-space map, AI Footprint Meter.
+One-click MCP server endpoints and webhooks for AI agents, GIS pipelines, and IoT sensors.
 
-Every tool run shows an Eco cost badge: estimated energy (Wh), water (mL), and CO2e (g) of its AI calls.
+## Phase 3 — Ambient Wallpapers & Spatial
 
-## Phase 2 — Mobile, push, devices
-
-- Mobile app
-- Push notifications, including smartwatch alerts delivered through the phone
-- Device API so sensors such as an ESP32 can post readings into a chain
-
-## Phase 3 — MCP tools
-
-Export a finished Chainnes tool as an MCP tool that AI assistants can call.
+Living desktop/mobile wallpapers and WebAR ecological overlays.

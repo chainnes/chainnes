@@ -4,12 +4,12 @@ See [ROADMAP.md](./ROADMAP.md).
 
 ## Phase 1
 
-Web studio: chain blocks into tools, templates, share links, and Eco cost estimates.
+Web Studio and embeds: visual chain builder, shareable links, and iframe/script widgets.
 
 ## Phase 2
 
-Mobile app, push notifications (smartwatch via phone), and a device API for IoT sensors.
+MCP and developer APIs: MCP endpoints and webhooks for AI agents, GIS pipelines, and IoT sensors.
 
 ## Phase 3
 
-Export tools as MCP tools for AI assistants. Pro payments wait until the business can bill.
+Ambient wallpapers and spatial: living desktop/mobile wallpapers and WebAR ecological overlays.
