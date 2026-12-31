@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing | Chainnes Studio</title>
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="app-header">
+    <a href="https://chainnes.com/">Chainnes</a>
+    <nav>
+      <a href="/login/">Log in</a>
+      <a class="btn-primary" href="/signup/">Start building</a>
+    </nav>
+  </header>
+  <main class="wrap stack">
+    <h1>Build for free. Pay when you publish.</h1>
+    <p class="muted">Make stories at no cost. Pro is a waitlist for now. No card is collected.</p>
+    <div class="toolbar">
+      <button class="btn" type="button" data-interval="monthly">Monthly</button>
+      <button class="btn" type="button" data-interval="yearly">Yearly</button>
+    </div>
+    <div class="price-grid" id="plans"></div>
+    <p class="muted" id="waitlist-status"></p>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/pricing.js"></script>
+</body>
+</html>

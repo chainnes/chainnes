@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stories | Chainnes Studio</title>
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="app-header">
+    <a href="/dashboard/">Chainnes Studio</a>
+    <nav>
+      <a href="/templates/">Templates</a>
+      <a href="/pricing/">Pricing</a>
+      <button class="btn" type="button" id="logout">Log out</button>
+    </nav>
+  </header>
+  <main class="wrap stack">
+    <div class="toolbar">
+      <h1>Your stories</h1>
+      <button class="btn-primary" type="button" id="new-story">New story</button>
+    </div>
+    <p class="muted" id="usage"></p>
+    <div id="story-list" class="stack"></div>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

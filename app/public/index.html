@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chainnes Studio</title>
+  <script src="/js/theme.js"></script>
+  <script>
+    fetch("/api/auth/me").then((r) => r.json()).then((data) => {
+      location.replace(data.user ? "/dashboard/" : "/login/");
+    }).catch(() => location.replace("/login/"));
+  </script>
+</head>
+<body>
+  <p>Opening Chainnes Studio…</p>
+</body>
+</html>

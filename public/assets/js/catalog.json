@@ -1,0 +1,61 @@
+{
+  "layers": [
+    {
+      "slug": "temperature",
+      "name": "Temperature",
+      "category": "Weather & Climate"
+    },
+    {
+      "slug": "wind",
+      "name": "Wind",
+      "category": "Weather & Climate"
+    },
+    {
+      "slug": "rain",
+      "name": "Rain",
+      "category": "Weather & Climate"
+    },
+    {
+      "slug": "satellite",
+      "name": "Satellite true color",
+      "category": "Land & Nature"
+    },
+    {
+      "slug": "terrain",
+      "name": "Terrain contours",
+      "category": "Land & Nature"
+    },
+    {
+      "slug": "pm25",
+      "name": "PM2.5 air quality",
+      "category": "Air & Water"
+    },
+    {
+      "slug": "drawings",
+      "name": "Points and areas",
+      "category": "Air & Water"
+    }
+  ],
+  "templates": [
+    {
+      "slug": "manila-air",
+      "name": "A week of air in Metro Manila",
+      "tier": "Free"
+    },
+    {
+      "slug": "province-rain",
+      "name": "Rainfall over a province",
+      "tier": "Free"
+    },
+    {
+      "slug": "typhoon-path",
+      "name": "Typhoon path story",
+      "tier": "Pro"
+    },
+    {
+      "slug": "tree-cover",
+      "name": "Forest and tree cover",
+      "tier": "Pro"
+    }
+  ]
+}

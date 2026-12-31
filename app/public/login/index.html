@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in | Chainnes Studio</title>
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="app-header">
+    <a href="https://chainnes.com/">Chainnes</a>
+    <nav>
+      <a href="/pricing/">Pricing</a>
+      <a href="/signup/">Sign up</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <form class="card stack" id="login-form">
+      <h1>Log in</h1>
+      <label>Email <input name="email" type="email" required autocomplete="username"></label>
+      <label>Password <input name="password" type="password" required autocomplete="current-password"></label>
+      <button class="btn-primary" type="submit">Log in</button>
+      <p class="muted" id="login-error"></p>
+      <p class="muted">Password reset is not sending email yet.</p>
+    </form>
+  </main>
+  <script src="/js/api.js"></script>
+  <script>
+    document.getElementById("login-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const form = new FormData(event.target);
+      try {
+        await api("/api/auth/login", { method: "POST", body: JSON.stringify({ email: form.get("email"), password: form.get("password") }) });
+        location.href = "/dashboard/";
+      } catch (error) {
+        document.getElementById("login-error").textContent = error.message;
+      }
+    });
+  </script>
+</body>
+</html>

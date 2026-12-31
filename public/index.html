@@ -1,383 +1,79 @@
 <!DOCTYPE html>
-<html lang="en" class="home home-compact">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chainnes | Solarpunk Creative Tech Studio</title>
-  <meta name="description" content="Chainnes is a Philippines-based Solarpunk Creative Tech Studio. Try playable, repairable browser tools, simulations, AI workflows, and community apps, or commission a custom build.">
+  <title>Chainnes Studio</title>
+  <meta name="description" content="Build with intelligence. Automate with purpose.">
   <link rel="canonical" href="https://chainnes.com/">
-  <meta property="og:title" content="Chainnes — Solarpunk Creative Tech Studio">
-  <meta property="og:description" content="A Philippines-based studio building playable, repairable browser tools anyone can try, plus custom work for NGOs, eco-brands, and teams.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://chainnes.com/">
-  <meta property="og:image" content="https://chainnes.com/assets/images/chainnes-logo-day.png">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Chainnes — Solarpunk Creative Tech Studio">
-  <meta name="twitter:description" content="Playable solarpunk tools, simulations, and community apps from a studio in the Philippines.">
   <link rel="icon" type="image/png" href="/assets/images/chainnes-logo-day.png">
-  <script src="/assets/js/theme.js?v=20261226"></script>
+  <script src="/assets/js/theme.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,520;0,9..144,680;1,9..144,520;1,9..144,680&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/site.css?v=20261226c">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="/assets/css/studio.css">
 </head>
 <body>
-  <a class="skip-link" href="#intro">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="#intro">
-      <img class="logo-day" src="/assets/images/chainnes-logo-day.png" alt="" width="36" height="36">
-      <img class="logo-night" src="/assets/images/chainnes-logo.png" alt="" width="36" height="36">
-      <span>Chainnes</span>
-    </a>
-    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-      <span class="nav-toggle-bars" aria-hidden="true"></span>
-    </button>
-    <nav id="site-nav" class="site-nav" data-site-nav aria-label="Primary">
-      <div class="nav-links">
-        <div class="nav-mega" data-mega>
-          <button type="button" class="nav-mega-toggle" data-mega-toggle aria-expanded="false" aria-controls="mega-products" id="mega-products-btn">Products <svg class="nav-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 4.2 6 8l3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <div class="mega-panel" id="mega-products" role="region" aria-labelledby="mega-products-btn" hidden>
-            <div class="mega-grid mega-grid--4">
-              <div class="mega-col">
-                <h3 class="mega-heading"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C6 11 12 5 20 4c-1 9-7 15-15 15z"/><path d="M9 16c2-1.4 4-3.4 6.5-6.5"/></svg> Community &amp; Civic</h3>
-                <ul class="mega-list">
-                <li>
-                  <a class="mega-item" href="https://civi-ph.charlenecordero.com/" target="_blank" rel="noopener noreferrer">
-                    <span class="mega-item-title">Civi</span>
-                    <span class="mega-item-desc">Community resilience hub for local hazards, transit, and news</span>
-                    <span class="status-chip status-chip--live">Live Demo</span>
-                  </a>
-                </li>
-                </ul>
-              </div>
-              <div class="mega-col">
-                <h3 class="mega-heading"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.4v2.2M12 18.4v2.2M3.4 12h2.2M18.4 12h2.2M6.1 6.1l1.6 1.6M16.3 16.3l1.6 1.6M17.9 6.1l-1.6 1.6M7.7 16.3l-1.6 1.6"/></svg> AI &amp; Automation</h3>
-                <ul class="mega-list">
-                <li>
-                  <div class="mega-item mega-item--static">
-                    <span class="mega-item-title">Green Desk Agent</span>
-                    <span class="mega-item-desc">n8n RAG support and lead agent</span>
-                    <span class="status-chip status-chip--proto">Prototype</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="mega-item mega-item--static">
-                    <span class="mega-item-title">Dashboards as a service</span>
-                    <span class="mega-item-desc">Charts and views you can hand over and keep</span>
-                    <span class="status-chip status-chip--offer">Offering</span>
-                  </div>
-                </li>
-                </ul>
-              </div>
-              <div class="mega-col">
-                <h3 class="mega-heading"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 14c0-4-3.2-6.2-7-6.5 1.6 3.8 4 5.8 7 6.5z"/><path d="M12 12c0-3.4 3-6 7.2-6.2C17.4 9.2 15 11.2 12 12z"/></svg> IoT &amp; Garden</h3>
-                <ul class="mega-list">
-                <li>
-                  <div class="mega-item mega-item--static">
-                    <span class="mega-item-title">Hardin Sensor</span>
-                    <span class="mega-item-desc">A hydroponics sensor for garden beds</span>
-                    <span class="status-chip status-chip--dev">In development</span>
-                  </div>
-                </li>
-                </ul>
-              </div>
-              <div class="mega-col">
-                <h3 class="mega-heading"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C6 11 12 5 20 4c-1 9-7 15-15 15z"/><path d="M9 16c2-1.4 4-3.4 6.5-6.5"/></svg> AR &amp; Storytelling</h3>
-                <ul class="mega-list">
-                <li>
-                  <div class="mega-item mega-item--static">
-                    <span class="mega-item-title">Chainnes AR Tag</span>
-                    <span class="mega-item-desc">WebAR stories for places and projects</span>
-                    <span class="status-chip status-chip--proto">Prototype</span>
-                  </div>
-                </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="nav-mega" data-mega>
-          <button type="button" class="nav-mega-toggle" data-mega-toggle aria-expanded="false" aria-controls="mega-solutions" id="mega-solutions-btn">Solutions <svg class="nav-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 4.2 6 8l3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <div class="mega-panel" id="mega-solutions" role="region" aria-labelledby="mega-solutions-btn" hidden>
-            <div class="mega-grid mega-grid--2">
-              <div class="mega-col">
-                <h3 class="mega-heading"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 14c0-4-3.2-6.2-7-6.5 1.6 3.8 4 5.8 7 6.5z"/><path d="M12 12c0-3.4 3-6 7.2-6.2C17.4 9.2 15 11.2 12 12z"/></svg> By who you are</h3>
-                <ul class="mega-list">
-                <li>
-                  <a class="mega-item" href="/about/#consult">
-                    <span class="mega-item-title">LGUs &amp; communities</span>
-                    <span class="mega-item-desc">Civic tools for barangays and councils</span>
-                  </a>
-                </li>
-                <li>
-                  <a class="mega-item" href="/about/#consult">
-                    <span class="mega-item-title">Small green businesses</span>
-                    <span class="mega-item-desc">Sites and workflows for small climate-minded shops</span>
-                  </a>
-                </li>
-                <li>
-                  <a class="mega-item" href="/about/#consult">
-                    <span class="mega-item-title">Farms &amp; gardens</span>
-                    <span class="mega-item-desc">Tools for plots, beds, and growers</span>
-                    <span class="status-chip status-chip--concept">Concept</span>
-                  </a>
-                </li>
-                <li>
-                  <a class="mega-item" href="/about/#consult">
-                    <span class="mega-item-title">NGOs &amp; educators</span>
-                    <span class="mega-item-desc">Learning pages and shared knowledge bases</span>
-                  </a>
-                </li>
-                </ul>
-              </div>
-              <div class="mega-col">
-                <h3 class="mega-heading"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.4v2.2M12 18.4v2.2M3.4 12h2.2M18.4 12h2.2M6.1 6.1l1.6 1.6M16.3 16.3l1.6 1.6M17.9 6.1l-1.6 1.6M7.7 16.3l-1.6 1.6"/></svg> By what you need</h3>
-                <ul class="mega-list">
-                <li>
-                  <a class="mega-item" href="/about/#consult">
-                    <span class="mega-item-title">Automation &amp; workflows</span>
-                    <span class="mega-item-desc">n8n, agents, and quiet handoffs</span>
-                  </a>
-                </li>
-                <li>
-                  <a class="mega-item" href="/about/#consult">
-                    <span class="mega-item-title">Web &amp; dashboards</span>
-                    <span class="mega-item-desc">Pages and panels people can keep</span>
-                  </a>
-                </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="nav-mega" data-mega>
-          <button type="button" class="nav-mega-toggle" data-mega-toggle aria-expanded="false" aria-controls="mega-resources" id="mega-resources-btn">Resources <svg class="nav-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 4.2 6 8l3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <div class="mega-panel" id="mega-resources" role="region" aria-labelledby="mega-resources-btn" hidden>
-            <div class="mega-grid mega-grid--2">
-              <div class="mega-col">
-                <h3 class="mega-heading"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6.2C7.6 5 10 6 12 7.6 14 6 16.4 5 19 6.2V18c-2.6-1.2-5 .1-7 1.6-2-1.5-4.4-2.8-7-1.6z"/><path d="M12 7.6V19.6"/></svg> Learn</h3>
-                <ul class="mega-list">
-                <li>
-                  <div class="mega-item mega-item--static mega-item--soon">
-                    <span class="mega-item-title">Field notes</span>
-                    <span class="mega-item-desc">Short posts from the studio</span>
-                    <span class="status-chip status-chip--soon">Coming soon</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="mega-item mega-item--static mega-item--soon">
-                    <span class="mega-item-title">Learning hub</span>
-                    <span class="mega-item-desc">Courses and paths to try</span>
-                    <span class="status-chip status-chip--soon">Coming soon</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="mega-item mega-item--static mega-item--soon">
-                    <span class="mega-item-title">Open guides</span>
-                    <span class="mega-item-desc">How-tos you can copy</span>
-                    <span class="status-chip status-chip--soon">Coming soon</span>
-                  </div>
-                </li>
-                </ul>
-              </div>
-              <div class="mega-col">
-                <h3 class="mega-heading"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C6 11 12 5 20 4c-1 9-7 15-15 15z"/><path d="M9 16c2-1.4 4-3.4 6.5-6.5"/></svg> Studio</h3>
-                <ul class="mega-list">
-                  <li>
-                    <a class="mega-item" href="/about/">
-                      <span class="mega-item-title">About</span>
-                      <span class="mega-item-desc">Who runs the studio</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="mega-item" href="/about/#consult">
-                      <span class="mega-item-title">Contact</span>
-                      <span class="mega-item-desc">Say what you need</span>
-                    </a>
-                  </li>
-                <li>
-                  <div class="mega-item mega-item--static mega-item--soon">
-                    <span class="mega-item-title">Project status</span>
-                    <span class="mega-item-desc">What is live and what is next</span>
-                    <span class="status-chip status-chip--soon">Coming soon</span>
-                  </div>
-                </li>
-                </ul>
-              </div>
-              </div>
-            <div class="mega-foot">
-              <p class="mega-foot-note">☀️ Philippines first, then ASEAN</p>
-              <a class="mega-foot-link" href="/about/#consult">Say hello →</a>
-            </div>
-          </div>
-        </div>
-        <a class="nav-plain" href="#tools">Studio tools</a>
-        <a class="nav-plain" href="/about/">About</a>
-        <a class="nav-plain" href="/about/#consult">Work with us</a>
-      </div>
-      <div class="nav-tools">
-        <a class="btn btn-civi" href="https://civi-ph.charlenecordero.com/" target="_blank" rel="noopener noreferrer">Try Civi</a>
-        <a class="btn-primary" href="#tools">Explore tools</a>
-      </div>
-    </nav>
-    <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to night theme">
-        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M4.8 4.8l1.6 1.6M17.6 17.6l1.6 1.6M19.2 4.8l-1.6 1.6M6.4 17.6l-1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3.2A8.2 8.2 0 1 0 20.8 14 6.6 6.6 0 0 1 16 3.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>        </svg>
-    </button>
-  </header>
-
-  <svg class="icon-sprite" aria-hidden="true" focusable="false">
-    <symbol id="i-sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 14c0-4-3.2-6.2-7-6.5 1.6 3.8 4 5.8 7 6.5z"/><path d="M12 12c0-3.4 3-6 7.2-6.2C17.4 9.2 15 11.2 12 12z"/></symbol>
-    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C6 11 12 5 20 4c-1 9-7 15-15 15z"/><path d="M9 16c2-1.4 4-3.4 6.5-6.5"/></symbol>
-    <symbol id="i-wreath" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18c-2.4-1.6-4-4.4-3.4-8"/><path d="M16 18c2.4-1.6 4-4.4 3.4-8"/><path d="M8.2 10.2c1.2 2 2.4 3.2 3.8 4"/><path d="M15.8 10.2c-1.2 2-2.4 3.2-3.8 4"/><path d="M12 14.2V19"/><circle cx="12" cy="8.2" r="1.3" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4c2.4 2.6 2.4 13.4 0 16"/><path d="M12 4c-2.4 2.6-2.4 13.4 0 16"/><path d="M4.6 12h14.8"/></symbol>
-    <symbol id="i-wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15c1.8-3 2.8-3 4.6 0s2.8 3 4.6 0 2.8-3 4.6 0 2.6 3 4.2 0"/></symbol>
-    <symbol id="i-cycle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 8.5a5 5 0 0 1 8-1.8"/><path d="M16.2 3.8v4.2h-4.2"/><path d="M16.5 15.5a5 5 0 0 1-8 1.8"/><path d="M7.8 20.2v-4.2h4.2"/></symbol>
-    <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11.5 12 17l5-5.5"/><path d="M6 20h12"/></symbol>
-    <symbol id="i-trees" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20v-6"/><path d="M5.2 14.2C5.2 10.4 8 8 8 8s2.8 2.4 2.8 6.2"/><path d="M16.2 20V12"/><path d="M13 12.2C13 8 16.2 5.2 16.2 5.2S19.4 8 19.4 12.2"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 19 6.2V12c0 4.2-2.8 6.8-7 8.5-4.2-1.7-7-4.3-7-8.5V6.2z"/></symbol>
-    <symbol id="i-balance" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15"/><path d="M7 19.5h10"/><path d="M5 8h14"/><path d="M5 8 3.2 13"/><path d="M5 8 6.8 13"/><path d="M19 8l-1.8 5"/><path d="M19 8l1.8 5"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.4v2.2M12 18.4v2.2M3.4 12h2.2M18.4 12h2.2M6.1 6.1l1.6 1.6M16.3 16.3l1.6 1.6M17.9 6.1l-1.6 1.6M7.7 16.3l-1.6 1.6"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3.5" width="8" height="17" rx="2"/><path d="M11 18.2h2"/></symbol>
-    <symbol id="i-modules" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></symbol>
-    <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.2 6.2a3.2 3.2 0 0 0-4.2 4.4L4.5 16.1 7.9 19.5l5.5-5.5a3.2 3.2 0 0 0 4.4-4.2l-2.2 2.2-2.2-2.2z"/></symbol>
-    <symbol id="i-ridge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18 8.5 8.5 13 14l3.2-4L21 18"/><path d="M3 18h18"/></symbol>
-    <symbol id="i-bloom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7.2"/><path d="M9.2 15.2C9.2 11 12.4 8.6 16 8.4 15 12.2 12.6 14.6 9.2 15.2z"/></symbol>
-    <symbol id="i-page" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5h8.2L19 8.2V19.5H7z"/><path d="M15 4.6V8.4H18.8"/><path d="M9.5 12h5M9.5 15h5"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6.2C7.6 5 10 6 12 7.6 14 6 16.4 5 19 6.2V18c-2.6-1.2-5 .1-7 1.6-2-1.5-4.4-2.8-7-1.6z"/><path d="M12 7.6V19.6"/></symbol>
-  </svg>
-
+  <header class="site-nav" data-studio-nav></header>
   <main>
-    <section id="intro" class="intro home-intro">
-      <canvas id="node-field" class="node-field" aria-hidden="true"></canvas>
-      <div class="section-inner">
-        <div class="intro-copy">
-          <p class="kicker">Solarpunk Creative Tech Studio · Philippines</p>
-          <h1>
-            <span>Playable tools for a <em class="word-intel">living</em> future.</span>
-          </h1>
-          <p class="lede">Chainnes is a Philippines-based Solarpunk Creative Tech Studio. We build playable, repairable browser tools, simulations, AI workflows, and community apps for app.chainnes.com, plus custom builds for NGOs, eco-brands, and teams.</p>
-          <p class="chain-plain">The name Chainnes means linking steps together, like a workflow: Location → Live Earth Data → Visual Map → Plain-Language Story.</p>
-          <div class="intro-actions">
-            <a class="btn-primary" href="#tools">See the studio tools</a>
-            <a class="btn" href="/about/">About the studio</a>
-          </div>
+    <section class="hero">
+      <canvas id="hero-motion" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <h1>Build with intelligence. Automate with purpose.</h1>
+        <p class="sub">Earth stories from live maps.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="https://app.chainnes.com/signup/">Start building</a>
+          <a class="btn" href="https://app.chainnes.com/login/">Log in</a>
         </div>
+      </div>
+      <div class="hero-stage">
+        <div class="live-pill"><span><i class="live-dot"></i> Live</span><button class="replay" type="button" data-replay>Replay</button></div>
+        <div id="hero-map"></div>
       </div>
     </section>
 
-    <section id="tools" class="home-tools">
-      <div class="section-inner tools-inner">
-        <p class="kicker">Studio tools</p>
-        <h2>Five niches, ten tools.</h2>
-        <p class="section-copy">Scan each category. Where a tool name says Chain, it means linking steps in a workflow. Civi is live now. Unfold is a prototype. The rest are coming to app.chainnes.com.</p>
-        <div class="niche-grid">
-          <article class="niche-box">
-            <h3>GIS &amp; Remote Sensing</h3>
-            <ul class="niche-tools">
-              <li>
-                <div class="niche-tool-head">
-                  <strong>Earth-Data Chain Builder</strong>
-                  <span class="status-chip status-chip--soon">Coming to app.chainnes.com</span>
-                </div>
-                <p>Pick a location, then link live weather, sunlight, air quality, and terrain into an animated solarpunk map card.</p>
-              </li>
-              <li>
-                <div class="niche-tool-head">
-                  <strong>CanopyWatch</strong>
-                  <span class="status-chip status-chip--soon">Coming to app.chainnes.com</span>
-                </div>
-                <p>Urban Heat &amp; Canopy Explorer. Compare green cover with heat pockets in any city or barangay.</p>
-              </li>
-            </ul>
-          </article>
-          <article class="niche-box">
-            <h3>AI &amp; Automation</h3>
-            <ul class="niche-tools">
-              <li>
-                <div class="niche-tool-head">
-                  <strong>Eco-Alert Chain Simulator</strong>
-                  <span class="status-chip status-chip--soon">Coming to app.chainnes.com</span>
-                </div>
-                <p>Link a live trigger, such as heavy rain or an air-quality spike, to rules and a plain-language brief.</p>
-              </li>
-              <li>
-                <div class="niche-tool-head">
-                  <strong>Fix-or-Upcycle Assistant</strong>
-                  <span class="status-chip status-chip--soon">Coming to app.chainnes.com</span>
-                </div>
-                <p>Describe or snap a broken item to get a repair guide, difficulty score, or upcycling options.</p>
-              </li>
-            </ul>
-          </article>
-          <article class="niche-box">
-            <h3>AR/VR &amp; 3D</h3>
-            <ul class="niche-tools">
-              <li>
-                <div class="niche-tool-head">
-                  <strong>Unfold</strong>
-                  <span class="status-chip status-chip--proto">Prototype</span>
-                </div>
-                <p>3D Exploded-View Lab. Expand solar panels, turbines, reefs, or machines with clicks or webcam gestures.</p>
-              </li>
-              <li>
-                <div class="niche-tool-head">
-                  <strong>WebAR Balcony Preview</strong>
-                  <span class="status-chip status-chip--soon">Coming to app.chainnes.com</span>
-                </div>
-                <p>Use a phone camera to preview native plants, compost bins, or mini solar panels on a balcony or desk.</p>
-              </li>
-            </ul>
-          </article>
-          <article class="niche-box">
-            <h3>IoT &amp; Robotics</h3>
-            <ul class="niche-tools">
-              <li>
-                <div class="niche-tool-head">
-                  <strong>AEGIS Sensor &amp; Microgrid Sandbox</strong>
-                  <span class="status-chip status-chip--soon">Coming to app.chainnes.com</span>
-                </div>
-                <p>Drop virtual solar, soil, rain, and air sensors on a map, then simulate a storm or drought.</p>
-              </li>
-              <li>
-                <div class="niche-tool-head">
-                  <strong>Drone Survey Path Planner</strong>
-                  <span class="status-chip status-chip--soon">Coming to app.chainnes.com</span>
-                </div>
-                <p>Draw a mangrove, farm, or trail area and simulate battery-smart mapping paths.</p>
-              </li>
-            </ul>
-          </article>
-          <article class="niche-box">
-            <h3>Community &amp; Solarpunk Living</h3>
-            <ul class="niche-tools">
-              <li>
-                <div class="niche-tool-head">
-                  <strong>Cyber Cottage Designer</strong>
-                  <span class="status-chip status-chip--soon">Coming to app.chainnes.com</span>
-                </div>
-                <p>Design an off-grid tiny home or balcony setup and balance solar, water, and food output.</p>
-              </li>
-              <li>
-                <div class="niche-tool-head">
-                  <strong><a class="card-title" href="https://civi-ph.charlenecordero.com/" target="_blank" rel="noopener noreferrer">Civi</a></strong>
-                  <span class="status-chip status-chip--live">Live Demo</span>
-                </div>
-                <p>Community Resilience Hub. Live Philippine map for local hazards, transit, news, and preparedness.</p>
-                <a class="btn btn-civi" href="https://civi-ph.charlenecordero.com/" target="_blank" rel="noopener noreferrer">Open live demo</a>
-              </li>
-            </ul>
-          </article>
-        </div>
+    <section class="marquees" aria-label="Layer previews">
+      <div class="marquee"><div class="marquee-track" data-row="a"></div></div>
+      <div class="marquee reverse"><div class="marquee-track" data-row="b"></div></div>
+      <div class="marquee"><div class="marquee-track" data-row="c"></div></div>
+    </section>
+
+    <section class="section reveal">
+      <h2>There's a layer for that</h2>
+      <p class="line">Weather, land, air, and water.</p>
+      <div class="cards">
+        <article class="card"><h3>Weather &amp; Climate</h3><p class="line">Wind, rain, heat.</p></article>
+        <article class="card"><h3>Land &amp; Nature</h3><p class="line">Satellite and terrain.</p></article>
+        <article class="card"><h3>Air &amp; Water</h3><p class="line">Particles and place.</p></article>
       </div>
+    </section>
+
+    <section class="section reveal">
+      <h2>Data. Animate. Share.</h2>
+      <p class="line">Three steps. One map story.</p>
+      <div class="steps">
+        <article class="card"><h3>Data</h3><p class="line">Add a live layer.</p></article>
+        <article class="card"><h3>Animate</h3><p class="line">Fly the camera.</p></article>
+        <article class="card"><h3>Share</h3><p class="line">Publish or embed.</p></article>
+      </div>
+      <pre class="embed">&lt;iframe src="https://app.chainnes.com/s/your-story" title="Chainnes story"&gt;&lt;/iframe&gt;</pre>
     </section>
   </main>
-
-  <footer class="site-footer home-footer">
-    <p>Built by <a href="https://charlenecordero.com" target="_blank" rel="noopener noreferrer">Charlene Anne Cordero</a> · © 2026 Chainnes</p>
-  </footer>
-
-  <script src="/assets/js/site.js?v=20261226b" defer></script>
-  <script src="/assets/js/landing.js?v=20261226b" defer></script>
+  <footer class="footer" data-studio-footer></footer>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script>
+    const previews = [
+      ["wind", "Wind"], ["rain", "Rain"], ["heat", "PM2.5"], ["sat", "Satellite"],
+      ["terrain", "Terrain"], ["grass", "Cover"], ["solar", "Solar"], ["water", "Water"]
+    ];
+    document.querySelectorAll("[data-row]").forEach((track) => {
+      const html = previews.concat(previews).map(([kind, label]) =>
+        `<figure class="tile"><canvas data-preview="${kind}"></canvas><figcaption>${label}</figcaption></figure>`
+      ).join("");
+      track.innerHTML = html;
+    });
+  </script>
+  <script src="/assets/js/studio.js"></script>
 </body>
 </html>
