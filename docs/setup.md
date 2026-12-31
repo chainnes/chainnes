@@ -4,19 +4,19 @@
 
 The marketing deploy is the existing `chainnes` project.
 
-## What still needs creating
+## App deploy
 
-This environment cannot call the Cloudflare API, so these resources were not created here:
+The Pages project `chainnes-app` and custom domain `app.chainnes.com` are created in Cloudflare account `078c2c1d4c92050dc70ab1eea3b62941`.
 
-1. Pages project `chainnes-app`
-2. D1 database `chainnes-app`
-3. Pages binding: variable name `DB`, database `chainnes-app`
-4. Workers AI binding: variable name `AI`
-5. Optional secret `RESEND_API_KEY` and optional `RESEND_FROM` for email alerts
-6. Custom domain `app.chainnes.com` on the `chainnes-app` project
-7. Apply migrations: `npx wrangler d1 migrations apply chainnes-app --remote --config app/wrangler.jsonc`
+On every push to `main`, `.github/workflows/deploy-app.yml` runs `scripts/deploy-app.sh`. That script:
 
-After `wrangler d1 create chainnes-app`, put the real database id in `app/wrangler.jsonc`.
+1. Fails if `CLOUDFLARE_API_TOKEN` or `CLOUDFLARE_ACCOUNT_ID` is missing from the repo Actions secrets
+2. Creates D1 database `chainnes-app` if it does not exist
+3. Writes the real D1 id into `app/wrangler.jsonc` for the deploy
+4. Applies `app/migrations`
+5. Runs `wrangler pages deploy` to project `chainnes-app`, which binds D1 as `DB` and Workers AI as `AI`
+
+Optional Pages secrets: `RESEND_API_KEY` and `RESEND_FROM` for email alerts.
 
 ## Local app
 

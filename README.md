@@ -33,6 +33,6 @@ Email alerts send through Resend only when `RESEND_API_KEY` is set. Otherwise th
 
 The marketing site keeps the existing `chainnes` deploy on `main`.
 
-The app is a separate Cloudflare Pages project named `chainnes-app`. Bind D1 database `chainnes-app` as `DB`, bind Workers AI as `AI`, apply `app/migrations`, and attach `app.chainnes.com`.
+The app is Cloudflare Pages project `chainnes-app` at [app.chainnes.com](https://app.chainnes.com). Pushes to `main` deploy it through `.github/workflows/deploy-app.yml`. That workflow needs repo secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. It creates D1 `chainnes-app` if needed, binds `DB` and Workers AI `AI`, and applies migrations.
 
 See `docs/` for setup, architecture, the walkthrough, and [ROADMAP.md](docs/ROADMAP.md).
