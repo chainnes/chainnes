@@ -1,61 +1,232 @@
 {
-  "layers": [
+  "blocks": [
     {
-      "slug": "temperature",
-      "name": "Temperature",
-      "category": "Weather & Climate"
+      "slug": "weather",
+      "name": "Weather",
+      "kind": "data",
+      "category": "Data",
+      "summary": "Temperature, humidity, rain, wind, and sun for a place."
     },
     {
-      "slug": "wind",
-      "name": "Wind",
-      "category": "Weather & Climate"
-    },
-    {
-      "slug": "rain",
-      "name": "Rain",
-      "category": "Weather & Climate"
+      "slug": "air",
+      "name": "Air quality",
+      "kind": "data",
+      "category": "Data",
+      "summary": "PM2.5 readings for a place."
     },
     {
       "slug": "satellite",
-      "name": "Satellite true color",
-      "category": "Land & Nature"
+      "name": "Map imagery",
+      "kind": "data",
+      "category": "Data",
+      "summary": "True-color satellite imagery for a chosen date."
     },
     {
-      "slug": "terrain",
-      "name": "Terrain contours",
-      "category": "Land & Nature"
+      "slug": "pins",
+      "name": "Pins / CSV",
+      "kind": "data",
+      "category": "Data",
+      "summary": "Places you paste as lat, lon, label."
     },
     {
-      "slug": "pm25",
-      "name": "PM2.5 air quality",
-      "category": "Air & Water"
+      "slug": "summary",
+      "name": "AI summary",
+      "kind": "process",
+      "category": "Process",
+      "summary": "A short plain-language brief of the chain so far."
     },
     {
-      "slug": "drawings",
-      "name": "Points and areas",
-      "category": "Air & Water"
+      "slug": "threshold",
+      "name": "Rule / alert",
+      "kind": "process",
+      "category": "Process",
+      "summary": "Fire an alert when a value crosses a limit."
+    },
+    {
+      "slug": "trend",
+      "name": "Average / trend",
+      "kind": "process",
+      "category": "Process",
+      "summary": "Average and direction of the latest series."
+    },
+    {
+      "slug": "card",
+      "name": "Card",
+      "kind": "output",
+      "category": "Output",
+      "summary": "A status card with the latest result."
+    },
+    {
+      "slug": "chart",
+      "name": "Chart",
+      "kind": "output",
+      "category": "Output",
+      "summary": "A simple series chart."
+    },
+    {
+      "slug": "map",
+      "name": "Map",
+      "kind": "output",
+      "category": "Output",
+      "summary": "A live map of the place, imagery, and pins."
+    },
+    {
+      "slug": "share",
+      "name": "Public link",
+      "kind": "output",
+      "category": "Output",
+      "summary": "A shareable page for the finished tool."
+    },
+    {
+      "slug": "embed",
+      "name": "Embed",
+      "kind": "output",
+      "category": "Output",
+      "summary": "An iframe snippet for another site."
+    },
+    {
+      "slug": "email",
+      "name": "Email alert",
+      "kind": "output",
+      "category": "Output",
+      "summary": "Send the alert by email when Resend is configured."
+    }
+  ],
+  "layers": [
+    {
+      "slug": "weather",
+      "name": "Weather",
+      "category": "Data"
+    },
+    {
+      "slug": "air",
+      "name": "Air quality",
+      "category": "Data"
+    },
+    {
+      "slug": "satellite",
+      "name": "Map imagery",
+      "category": "Data"
+    },
+    {
+      "slug": "pins",
+      "name": "Pins / CSV",
+      "category": "Data"
+    },
+    {
+      "slug": "summary",
+      "name": "AI summary",
+      "category": "Process"
+    },
+    {
+      "slug": "threshold",
+      "name": "Rule / alert",
+      "category": "Process"
+    },
+    {
+      "slug": "trend",
+      "name": "Average / trend",
+      "category": "Process"
+    },
+    {
+      "slug": "card",
+      "name": "Card",
+      "category": "Output"
+    },
+    {
+      "slug": "chart",
+      "name": "Chart",
+      "category": "Output"
+    },
+    {
+      "slug": "map",
+      "name": "Map",
+      "category": "Output"
+    },
+    {
+      "slug": "share",
+      "name": "Public link",
+      "category": "Output"
+    },
+    {
+      "slug": "embed",
+      "name": "Embed",
+      "category": "Output"
+    },
+    {
+      "slug": "email",
+      "name": "Email alert",
+      "category": "Output"
     }
   ],
   "templates": [
     {
-      "slug": "manila-air",
-      "name": "A week of air in Metro Manila",
-      "tier": "Free"
+      "slug": "barangay-heat",
+      "name": "Barangay heat alert",
+      "tier": "Free",
+      "summary": "Manila weather, heat index over 40, alert card.",
+      "chain": [
+        "weather",
+        "threshold",
+        "card"
+      ],
+      "example": "Manila weather → heat index > 40 → alert"
     },
     {
-      "slug": "province-rain",
-      "name": "Rainfall over a province",
-      "tier": "Free"
+      "slug": "air-quality",
+      "name": "Air quality checker",
+      "tier": "Free",
+      "summary": "PM2.5, trend, and a live status chart.",
+      "chain": [
+        "air",
+        "trend",
+        "chart"
+      ]
     },
     {
-      "slug": "typhoon-path",
-      "name": "Typhoon path story",
-      "tier": "Pro"
+      "slug": "garden-planner",
+      "name": "Garden & planting planner",
+      "tier": "Free",
+      "summary": "Rain and sun, a planting rule, and an advice card.",
+      "chain": [
+        "weather",
+        "threshold",
+        "card"
+      ]
     },
     {
-      "slug": "tree-cover",
-      "name": "Forest and tree cover",
-      "tier": "Pro"
+      "slug": "rain-flood",
+      "name": "Rain/flood watch",
+      "tier": "Free",
+      "summary": "Rainfall totals, a rain chart, and a watch card.",
+      "chain": [
+        "weather",
+        "trend",
+        "chart"
+      ]
+    },
+    {
+      "slug": "green-space",
+      "name": "Green-space map",
+      "tier": "Free",
+      "summary": "Satellite imagery, your pins, and a map.",
+      "chain": [
+        "satellite",
+        "pins",
+        "map"
+      ]
+    },
+    {
+      "slug": "ai-footprint",
+      "name": "AI Footprint Meter",
+      "tier": "Free",
+      "summary": "Log your AI calls and estimate energy, water, and CO2e.",
+      "chain": [
+        "pins",
+        "trend",
+        "card",
+        "chart"
+      ]
     }
   ]
 }

@@ -7,7 +7,7 @@ export async function onRequestPost({ request, env, params }) {
   const user = await userFromRequest(env.DB, request);
   if (!user) return error("Log in required.", 401);
   const story = await env.DB.prepare("SELECT * FROM stories WHERE id = ? AND user_id = ?").bind(params.id, user.id).first();
-  if (!story) return error("Story not found.", 404);
+  if (!story) return error("Tool not found.", 404);
   const blocked = await assertPublishQuota(env.DB, user);
   if (blocked) return error(blocked, 402);
   await recordUsage(env.DB, user.id, "export", story.id);

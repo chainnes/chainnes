@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chainnes Studio</title>
-  <meta name="description" content="Build with intelligence. Automate with purpose.">
+  <title>Chainnes</title>
+  <meta name="description" content="Build with intelligence. Automate with purpose. Chain simple blocks into tools for a greener world.">
   <link rel="canonical" href="https://chainnes.com/">
   <link rel="icon" type="image/png" href="/assets/images/chainnes-logo-day.png">
   <script src="/assets/js/theme.js"></script>
@@ -21,10 +21,10 @@
       <canvas id="hero-motion" aria-hidden="true"></canvas>
       <div class="hero-copy">
         <h1>Build with intelligence. Automate with purpose.</h1>
-        <p class="sub">Earth stories from live maps.</p>
+        <p class="sub">Chain simple blocks into tools for a greener world. No code needed.</p>
         <div class="hero-actions">
           <a class="btn-primary" href="https://app.chainnes.com/signup/">Start building</a>
-          <a class="btn" href="https://app.chainnes.com/login/">Log in</a>
+          <a class="btn" href="/templates/">See templates</a>
         </div>
       </div>
       <div class="hero-stage">
@@ -33,39 +33,85 @@
       </div>
     </section>
 
-    <section class="marquees" aria-label="Layer previews">
+    <section class="marquees" aria-label="Block previews">
       <div class="marquee"><div class="marquee-track" data-row="a"></div></div>
       <div class="marquee reverse"><div class="marquee-track" data-row="b"></div></div>
       <div class="marquee"><div class="marquee-track" data-row="c"></div></div>
     </section>
 
     <section class="section reveal">
-      <h2>There's a layer for that</h2>
-      <p class="line">Weather, land, air, and water.</p>
-      <div class="cards">
-        <article class="card"><h3>Weather &amp; Climate</h3><p class="line">Wind, rain, heat.</p></article>
-        <article class="card"><h3>Land &amp; Nature</h3><p class="line">Satellite and terrain.</p></article>
-        <article class="card"><h3>Air &amp; Water</h3><p class="line">Particles and place.</p></article>
+      <h2>A tool is a chain</h2>
+      <p class="line">Data in → do something → result out.</p>
+      <div class="chain-demo" aria-label="Example chain">
+        <div class="snap">Manila weather</div>
+        <span>→</span>
+        <div class="snap">Heat index &gt; 40</div>
+        <span>→</span>
+        <div class="snap">Alert</div>
       </div>
     </section>
 
     <section class="section reveal">
-      <h2>Data. Animate. Share.</h2>
-      <p class="line">Three steps. One map story.</p>
-      <div class="steps">
-        <article class="card"><h3>Data</h3><p class="line">Add a live layer.</p></article>
-        <article class="card"><h3>Animate</h3><p class="line">Fly the camera.</p></article>
-        <article class="card"><h3>Share</h3><p class="line">Publish or embed.</p></article>
+      <h2>How it works</h2>
+      <p class="line">Pick. Chain. Launch.</p>
+      <div class="chain-demo snap-loop" aria-hidden="true">
+        <div class="snap">Weather</div>
+        <span>→</span>
+        <div class="snap">Alert</div>
+        <span>→</span>
+        <div class="snap">Card</div>
       </div>
-      <pre class="embed">&lt;iframe src="https://app.chainnes.com/s/your-story" title="Chainnes story"&gt;&lt;/iframe&gt;</pre>
+      <div class="steps">
+        <article class="card"><h3>1. Pick blocks</h3><p class="line">Weather, air, maps, your pins.</p></article>
+        <article class="card"><h3>2. Chain them</h3><p class="line">AI summary, rules, charts, maps.</p></article>
+        <article class="card"><h3>3. Launch</h3><p class="line">Share a link or embed it.</p></article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="templates">
+      <h2>Templates</h2>
+      <p class="line">Start from a ready chain.</p>
+      <div class="cards template-cards">
+        <a class="card" href="/templates/barangay-heat/"><h3>Barangay heat alert</h3><p class="chain-line">Weather → Heat rule → Card</p></a>
+        <a class="card" href="/templates/air-quality/"><h3>Air quality checker</h3><p class="chain-line">Air → Trend → Chart</p></a>
+        <a class="card" href="/templates/garden-planner/"><h3>Garden &amp; planting planner</h3><p class="chain-line">Weather → Rain rule → Card</p></a>
+        <a class="card" href="/templates/rain-flood/"><h3>Rain/flood watch</h3><p class="chain-line">Weather → Trend → Chart</p></a>
+        <a class="card" href="/templates/green-space/"><h3>Green-space map</h3><p class="chain-line">Imagery → Pins → Map</p></a>
+        <a class="card" href="/templates/ai-footprint/"><h3>AI Footprint Meter</h3><p class="chain-line">AI log → Trend → Card</p></a>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2>Who it's for</h2>
+      <p class="line">Communities, schools, LGUs, small eco businesses, makers.</p>
+    </section>
+
+    <section class="section reveal">
+      <h2>Pricing</h2>
+      <p class="line">Build for free. Pro is a founding waitlist. No card.</p>
+      <div class="cards two">
+        <article class="card"><h3>Free · $0</h3><p class="line">Unlimited tools. 1 publish a month.</p></article>
+        <article class="card"><h3>Pro · $9 / $79</h3><p class="line">Unlimited publishing. Join the waitlist.</p></article>
+      </div>
+      <p><a class="btn" href="/pricing/">See plans</a></p>
+    </section>
+
+    <section class="section reveal roadmap">
+      <h2>Roadmap</h2>
+      <p class="line">Web studio now. Phone and sensors next. AI assistants after that.</p>
+      <ol class="road-strip">
+        <li><strong>Phase 1</strong> Web studio</li>
+        <li><strong>Phase 2</strong> Mobile, push, device API</li>
+        <li><strong>Phase 3</strong> MCP tools</li>
+      </ol>
     </section>
   </main>
   <footer class="footer" data-studio-footer></footer>
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
   <script>
     const previews = [
-      ["wind", "Wind"], ["rain", "Rain"], ["heat", "PM2.5"], ["sat", "Satellite"],
-      ["terrain", "Terrain"], ["grass", "Cover"], ["solar", "Solar"], ["water", "Water"]
+      ["wind", "Weather"], ["rain", "Rain"], ["heat", "Air"], ["sat", "Maps"],
+      ["terrain", "Pins"], ["grass", "Rules"], ["solar", "Charts"], ["water", "Alerts"]
     ];
     document.querySelectorAll("[data-row]").forEach((track) => {
       const html = previews.concat(previews).map(([kind, label]) =>

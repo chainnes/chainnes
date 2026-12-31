@@ -12,7 +12,7 @@ export async function onRequestGet({ request, env, params }) {
   const user = await userFromRequest(env.DB, request);
   if (!user) return error("Log in required.", 401);
   const story = await owned(env.DB, user.id, params.id);
-  if (!story) return error("Story not found.", 404);
+  if (!story) return error("Tool not found.", 404);
   return json({
     story: {
       id: story.id,
@@ -30,7 +30,7 @@ export async function onRequestPatch({ request, env, params }) {
   const user = await userFromRequest(env.DB, request);
   if (!user) return error("Log in required.", 401);
   const story = await owned(env.DB, user.id, params.id);
-  if (!story) return error("Story not found.", 404);
+  if (!story) return error("Tool not found.", 404);
   let body;
   try {
     body = await readJson(request, 180000);
@@ -38,13 +38,17 @@ export async function onRequestPatch({ request, env, params }) {
     return error("Invalid request");
   }
   const title = body.title == null ? story.title : cleanTitle(body.title);
-  if (!title) return error("Give the story a short title.");
+  if (!title) return error("Give the tool a short title.");
   const packed = body.data == null ? story.data_json : cleanStoryData(body.data);
-  if (!packed) return error("Story data is invalid.");
-  if (body.data && Array.isArray(body.data.layers)) {
+  if (!packed) return error("Tool data is invalid.");
+  if (body.data) {
     const plan = planFor(user.plan);
-    if (body.data.layers.some((id) => !plan.layerIds.includes(id))) {
-      return error("That layer is part of Pro.", 402);
+    const allowed = plan.blockIds || plan.layerIds || [];
+    const used = Array.isArray(body.data.chain)
+      ? body.data.chain.map((block) => block.type).filter(Boolean)
+      : (Array.isArray(body.data.layers) ? body.data.layers : []);
+    if (used.some((id) => !allowed.includes(id))) {
+      return error("That block is part of Pro.", 402);
     }
   }
   await env.DB.prepare(
@@ -58,7 +62,7 @@ export async function onRequestDelete({ request, env, params }) {
   const user = await userFromRequest(env.DB, request);
   if (!user) return error("Log in required.", 401);
   const story = await owned(env.DB, user.id, params.id);
-  if (!story) return error("Story not found.", 404);
+  if (!story) return error("Tool not found.", 404);
   await env.DB.prepare("DELETE FROM stories WHERE id = ? AND user_id = ?").bind(params.id, user.id).run();
   return json({ ok: true });
 }
@@ -70,10 +74,10 @@ export async function onRequestPost({ request, env, params }) {
   const url = new URL(request.url);
   if (!url.searchParams.has("duplicate")) return error("Unsupported action.", 405);
   const story = await owned(env.DB, user.id, params.id);
-  if (!story) return error("Story not found.", 404);
+  if (!story) return error("Tool not found.", 404);
   const id = newId();
   const now = new Date().toISOString();
-  const title = cleanTitle(`${story.title} copy`) || "Untitled story";
+  const title = cleanTitle(`${story.title} copy`) || "Untitled tool";
   await env.DB.prepare(
     "INSERT INTO stories (id, user_id, title, data_json, published, created_at, updated_at) VALUES (?, ?, ?, ?, 0, ?, ?)"
   ).bind(id, user.id, title, story.data_json, now, now).run();

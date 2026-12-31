@@ -7,7 +7,7 @@
     header.innerHTML = `<a class="brand" href="/">Chainnes</a>
       <nav>
         <a href="/features/">Features</a>
-        <a href="/layers/">Layers</a>
+        <a href="/blocks/">Blocks</a>
         <a href="/templates/">Templates</a>
         <a href="/pricing/">Pricing</a>
       </nav>
@@ -41,7 +41,7 @@
         <div>
           <h3>Product</h3>
           <a href="https://app.chainnes.com/">Studio</a>
-          <a href="/layers/">Layers</a>
+          <a href="/blocks/">Blocks</a>
           <a href="/templates/">Templates</a>
           <a href="/pricing/">Pricing</a>
           <a href="/changelog/">Changelog</a>

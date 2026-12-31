@@ -4,3 +4,16 @@
 /products/* / 302
 /resources / 302
 /resources/* / 302
+/layers /blocks 301
+/layers/temperature /blocks/weather 301
+/layers/wind /blocks/weather 301
+/layers/rain /blocks/weather 301
+/layers/pm25 /blocks/air 301
+/layers/satellite /blocks/satellite 301
+/layers/terrain /blocks/satellite 301
+/layers/drawings /blocks/pins 301
+/layers/* /blocks 301
+/templates/manila-air /templates/air-quality 301
+/templates/province-rain /templates/rain-flood 301
+/templates/typhoon-path /templates/rain-flood 301
+/templates/tree-cover /templates/green-space 301

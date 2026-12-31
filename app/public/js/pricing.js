@@ -13,9 +13,9 @@
         <h2>Free</h2>
         <p><strong>$0</strong></p>
         <ul>
-          <li>Unlimited stories</li>
-          <li>${free.publishOrExportPerMonth} published story or HTML export per month</li>
-          <li>Free data layers and templates</li>
+          <li>Unlimited tools</li>
+          <li>${free.publishOrExportPerMonth} published tool or HTML export per month</li>
+          <li>Launch blocks and templates</li>
         </ul>
         <a class="btn-primary" href="/signup/">Start building</a>
       </article>
@@ -25,7 +25,7 @@
         <p><strong>$${proPrice}</strong> / ${proUnit}</p>
         <ul>
           <li>Unlimited publishing and exports</li>
-          <li>All data layers and templates</li>
+          <li>All blocks and templates</li>
         </ul>
         <button class="btn-primary" type="button" id="join-waitlist">Join the Pro waitlist</button>
       </article>`;

@@ -5,18 +5,19 @@ export async function onRequestGet({ params }) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Story | Chainnes Studio</title>
+  <title>Tool | Chainnes</title>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
   <link rel="stylesheet" href="/css/app.css">
 </head>
 <body class="share-body">
-  <main class="share-stage">
-    <h1 id="story-title">Loading story</h1>
+  <main class="share-stage stack">
+    <h1 id="story-title">Loading tool</h1>
     <p id="story-caption"></p>
-    <div id="map" class="share-map"></div>
-    <button type="button" id="replay">Replay</button>
+    <div id="preview-pane" class="stack"></div>
   </main>
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="/js/eco.js"></script>
+  <script src="/js/chain.js"></script>
   <script src="/js/player.js"></script>
   <script>window.CHAINNES_SHARE_ID = ${JSON.stringify(shareId)};</script>
   <script src="/js/share.js"></script>
