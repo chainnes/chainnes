@@ -170,6 +170,7 @@
         "threshold",
         "card"
       ],
+      "chainLabel": "Weather → Heat rule → Card",
       "example": "Manila weather → heat index > 40 → alert"
     },
     {
@@ -181,7 +182,8 @@
         "air",
         "trend",
         "chart"
-      ]
+      ],
+      "chainLabel": "Air → Trend → Chart"
     },
     {
       "slug": "garden-planner",
@@ -192,7 +194,8 @@
         "weather",
         "threshold",
         "card"
-      ]
+      ],
+      "chainLabel": "Weather → Rain rule → Card"
     },
     {
       "slug": "rain-flood",
@@ -203,7 +206,8 @@
         "weather",
         "trend",
         "chart"
-      ]
+      ],
+      "chainLabel": "Weather → Trend → Chart"
     },
     {
       "slug": "green-space",
@@ -214,7 +218,8 @@
         "satellite",
         "pins",
         "map"
-      ]
+      ],
+      "chainLabel": "Imagery → Pins → Map"
     },
     {
       "slug": "ai-footprint",
@@ -226,7 +231,8 @@
         "trend",
         "card",
         "chart"
-      ]
+      ],
+      "chainLabel": "AI log → Trend → Card"
     },
     {
       "slug": "watershed-canopy",
@@ -237,7 +243,8 @@
         "satellite",
         "threshold",
         "map"
-      ]
+      ],
+      "chainLabel": "Satellite NDVI → Forest change rule → GIS Map"
     },
     {
       "slug": "solar-microgrid",
@@ -248,7 +255,8 @@
         "weather",
         "threshold",
         "card"
-      ]
+      ],
+      "chainLabel": "IoT inverter / irradiance → Efficiency rule → Wallpaper"
     }
   ]
 }

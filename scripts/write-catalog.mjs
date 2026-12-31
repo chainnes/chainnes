@@ -4,12 +4,13 @@ import { BLOCKS, TEMPLATES } from "../shared/catalog.js";
 const catalog = {
   blocks: BLOCKS.map(({ slug, name, kind, category, summary }) => ({ slug, name, kind, category, summary })),
   layers: BLOCKS.map(({ slug, name, category }) => ({ slug, name, category })),
-  templates: TEMPLATES.map(({ slug, name, tier, summary, chain, example }) => ({
+  templates: TEMPLATES.map(({ slug, name, tier, summary, chain, chainLabel, example }) => ({
     slug,
     name,
     tier: tier === "pro" ? "Pro" : "Free",
     summary,
     chain,
+    chainLabel,
     example
   }))
 };

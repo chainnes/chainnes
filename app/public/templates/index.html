@@ -27,7 +27,7 @@
       catalog.templates.forEach((template) => {
         const card = document.createElement("article");
         card.className = "card";
-        const chain = (template.chain || []).join(" → ");
+        const chain = template.chainLabel || (template.chain || []).join(" → ");
         card.innerHTML = `<h2>${template.name}</h2><p>${template.summary}</p><p class="muted">${chain}</p><button class="btn-primary" data-slug="${template.slug}">Use template</button>`;
         root.appendChild(card);
       });
